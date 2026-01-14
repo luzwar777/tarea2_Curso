@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Villa J - Tu Destino Perfecto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo"> Hotel Villa J</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#habitaciones">Habitaciones</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <div class="hero-content">
+        <h1>Bienvenido al Hotel Vila J</h1>
+        <p>La experiencia de lujo que mereces</p>
+        <button class="btn" onclick="scrollToSection('habitaciones')">Reserva Ahora</button>
+    </div>
+</section>
+
+<section id="habitaciones">
+    <h2>Nuestras Habitaciones</h2>
+    <div class="rooms-grid">
+        <div class="room-card">
+            <div class="room-image">🛏️</div>
+            <div class="room-info">
+                <h3>Habitación Estándar</h3>
+                <p>Cama queen size, baño privado, TV y Wi-Fi</p>
+                <p class="price">$150 / noche</p>
+                <button class="btn" onclick="reservar('Estándar')">Reservar</button>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <div class="room-image">🛋️</div>
+            <div class="room-info">
+                <h3>Suite Deluxe</h3>
+                <p>Jacuzzi, cama king size y vista al mar</p>
+                <p class="price">$280 / noche</p>
+                <button class="btn" onclick="reservar('Deluxe')">Reservar</button>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <div class="room-image">👑</div>
+            <div class="room-info">
+                <h3>Suite Presidencial</h3>
+                <p>Terraza privada y servicio VIP</p>
+                <p class="price">$500 / noche</p>
+                <button class="btn" onclick="reservar('Presidencial')">Reservar</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="servicios" class="services">
+    <h2>Nuestros Servicios</h2>
+    <div class="services-grid">
+        <div class="service-item">🍽️ Restaurante</div>
+        <div class="service-item">🏊 Piscina</div>
+        <div class="service-item">💪 Gimnasio</div>
+        <div class="service-item">🧖 Spa</div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contáctanos</h2>
+    <form class="contact-form" onsubmit="enviarFormulario(event)">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="mensaje" rows="5" placeholder="Mensaje" required></textarea>
+        <button type="submit" class="btn">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Hotel Villa J</p>
+</footer>
+
+<div class="notification" id="notification"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
